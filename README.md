@@ -1,6 +1,6 @@
 # repair-desk Lambda handlers
 
-The `lambda/` and `lambda-2/` directories contain the intake and worker packages respectively. Each contains the same handler module. The root copy is used by the local tests. Configure the application delivery source so each function receives its corresponding directory.
+Both Lambda functions use the root `repair_desk.py` module. Set their handlers to `repair_desk.intake` and `repair_desk.process` respectively.
 
 Python 3.12+, using the boto3 SDK included in the AWS Lambda Python runtime.
 
